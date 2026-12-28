@@ -39,13 +39,9 @@ Nothing is sent until you choose to send it: you decide who receives your detail
 
 ## For help desks and support teams
 
-To receive the details directly in your form or by email, use the [Send to button](https://github.com/supportdetails/send-device-details): free code for your website, and links for Zendesk, Google Forms and email.
+Everything for companies is in one place: **[send-device-details](https://github.com/supportdetails/send-device-details)**. A button that fills in your support form, links for Zendesk, Google Forms and email, and ready-made replies in five languages. All free.
 
-Text you can paste into a reply or a help center article:
-
-> To help us find the problem faster, please open https://www.mysupportdetails.com/ on the device where it happens, press TAKE SCREENSHOT and attach the image to your reply. Nothing needs to be installed.
-
-To open the page in your customer's language, add the language code, for example [/it/](https://www.mysupportdetails.com/it/), [/de/](https://www.mysupportdetails.com/de/) or [/es/](https://www.mysupportdetails.com/es/). Replies in five languages, a button and an issue form are in the [support details templates](https://github.com/supportdetails/support-details-templates). More in the [guide for support teams](https://www.mysupportdetails.com/web/for-support-teams/).
+More in the [guide for support teams](https://www.mysupportdetails.com/web/for-support-teams/).
 
 ## Bufferbloat test
 
