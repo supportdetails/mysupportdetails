@@ -27,4 +27,4 @@ Share them with a support team you contacted yourself. The IP address is the mos
 
 ## Can a support team ask for them with a link?
 
-Yes. The [support details templates](https://github.com/supportdetails/support-details-templates) include replies in five languages, a button and a GitHub issue form.
+Yes. The [send-device-details](https://github.com/supportdetails/send-device-details) page has replies in five languages, a button for your form and a GitHub issue form.
