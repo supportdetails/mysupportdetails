@@ -1,6 +1,11 @@
 # My Support Details
 
-[MySupportDetails.com](https://www.mysupportdetails.com/) is a free page that shows your support details at a glance: browser, operating system, IP address, internet provider and screen, ready to copy or send to tech support.
+[MySupportDetails.com](https://www.mysupportdetails.com/) is a free page that shows your support details at a glance: browser, operating system, IP address, internet provider and screen, ready to copy or send to whoever is helping you.
+
+> **This is a tool, not a support service.** My Support Details shows the details of your device, so you can send them to whoever is helping you. We do not repair devices or answer support requests: if you have a problem, contact the company behind the product or service you use.
+
+- **Were you asked for your device details?** [Open the page](https://www.mysupportdetails.com/) and send them to whoever asked for them.
+- **Do you run a company or a support team?** [Add the button to your support form](https://github.com/supportdetails/send-device-details): the code is free.
 
 **See your support details: [www.mysupportdetails.com](https://www.mysupportdetails.com/)**
 
@@ -30,9 +35,11 @@ Read more: [What are support details?](WHAT-ARE-SUPPORT-DETAILS.md)
 2. Export the details as an image, PDF, CSV or plain text. You can leave out what you do not want to share, such as your IP address, from the image and the PDF.
 3. Attach the file, or paste the text, in your own email, chat or ticket.
 
-The site does not send the message for you: you decide who receives your details.
+Nothing is sent until you choose to send it: you decide who receives your details. If you came from a company's link, a **Send to** button shows who will receive them, and they go only if you press it.
 
 ## For help desks and support teams
+
+To receive the details directly in your form or by email, use the [Send to button](https://github.com/supportdetails/send-device-details): free code for your website, and links for Zendesk, Google Forms and email.
 
 Text you can paste into a reply or a help center article:
 
@@ -60,7 +67,6 @@ Full text: [Privacy Policy](https://www.mysupportdetails.com/web/privacy-policy)
 | Official name | My Support Details (MySupportDetails.com) |
 | Only official website | https://www.mysupportdetails.com/ |
 | Domain registered | 28 December 2022 |
-| Operated by | KuramaLab, Italy |
 | Maintainer | Michel-IT |
 | Price | Free |
 | Languages | 46 for the tools, 11 for the guides |
@@ -72,5 +78,7 @@ The full timeline is in [HISTORY.md](HISTORY.md).
 My Support Details is a separate service from supportdetails.com and supportinfo.io. It is not affiliated with, endorsed by or connected to either of them or to the people who run them. It has never changed its name or address.
 
 ## Contact
+
+These contacts are only for errors in the site, not for problems with your device.
 
 Found a wrong value? Press **REPORT ISSUE** on the site, open an issue here, or use the [contact page](https://www.mysupportdetails.com/web/contact). Please do not post your IP address or other personal data in a public issue.
